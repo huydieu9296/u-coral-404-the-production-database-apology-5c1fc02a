@@ -1,0 +1,1 @@
+{"description": "The Production Database Apology \u2014 a one-line entry (make.fun bounty entry)", "license": "MIT", "main": "main.ts", "name": "u-coral-404-the-production-database-apology-5c1fc02a", "scripts": {"start": "node main.ts"}, "type": "module", "version": "1.0.0"}
